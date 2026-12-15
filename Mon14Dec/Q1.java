@@ -1,4 +1,4 @@
-public class creatdoublyLLandprintit {
+public class Q1 {
 
     static class Node {
         int val;
